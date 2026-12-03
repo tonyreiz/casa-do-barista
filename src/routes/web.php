@@ -26,6 +26,12 @@ Route::get('/cardapio', [CardapioController::class, 'cardapio'])->name('cardapio
 Route::get('/cardapio/categoria/{id_categoria}', [CardapioController::class, 'cardapio'])->name('cardapio.categoria');
 Route::get('/contato', [ContatoController:: class, 'contato'])->name('contato');
 
+// ROTA DOCUMENTAÇÃO API
+
+//  1- URL; 2- NOME DA PASTA; 
+
+Route::view('/documentacao', 'api.documentacao')->name('api.documentacao');
+
 // ROTAS DASHBOARD
 
 Route::middleware('guest')->group(function () {
@@ -117,7 +123,7 @@ Route::middleware('auth')->group(function () {
         |--------------------------------------------------------------------------
         */
 
-        Route::get('/galeria', [GaleriaController::class, 'index'])
+        Route::get('/galeria', [GaleriaController::class, 'galeria'])
             ->name('admin.galeria.index');
 
 
@@ -127,7 +133,7 @@ Route::middleware('auth')->group(function () {
         |--------------------------------------------------------------------------
         */
 
-        Route::get('/produto', [ProdutoController::class, 'index'])
+        Route::get('/produto', [ProdutoController::class, 'produto'])
             ->name('admin.produto.index');
 
 

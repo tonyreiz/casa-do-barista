@@ -174,6 +174,7 @@
         opacity: 0;
         transform: translateY(-20px);
     }
+
     to {
         opacity: 1;
         transform: translateY(0);
@@ -185,6 +186,7 @@
         opacity: 1;
         transform: translateY(0);
     }
+
     to {
         opacity: 0;
         transform: translateY(-20px);
@@ -463,7 +465,7 @@ body {
     font-family: var(--fonte-titulo);
     -webkit-text-stroke: 1px var(--cor-fundo-1);
     position: relative;
-    
+
 }
 
 
@@ -710,11 +712,11 @@ body {
 
 }
 
-.estrela-ativa{
+.estrela-ativa {
     opacity: 1;
 }
 
-.estrela-inativa{
+.estrela-inativa {
     opacity: .2;
 }
 
@@ -1186,37 +1188,37 @@ body {
 .menu .item-submenu {
     position: relative;
 }
- 
+
 /* Submenu fechado */
 .menu .item-submenu .submenu {
     position: absolute;
     top: 100%;
     left: 0;
- 
+
     display: flex;
     flex-direction: column;
- 
+
     min-width: 220px;
     padding: 10px 0;
     margin: 0;
- 
+
     background-color: #0b0b0b;
     border-radius: 0 0 8px 8px;
- 
+
     list-style: none;
- 
+
     opacity: 0;
     visibility: hidden;
     transform: translateY(10px);
- 
+
     transition:
         opacity 0.3s ease,
         transform 0.3s ease,
         visibility 0.3s ease;
- 
+
     z-index: 1000;
 }
- 
+
 /* Abre o submenu ao passar o mouse */
 .menu .item-submenu:hover .submenu,
 .menu .item-submenu:focus-within .submenu {
@@ -1224,29 +1226,29 @@ body {
     visibility: visible;
     transform: translateY(0);
 }
- 
+
 /* Cada item do submenu */
 .menu .item-submenu .submenu li {
     display: block;
     width: 100%;
     margin: 0;
 }
- 
+
 /* Links do submenu */
 .menu .item-submenu .submenu li a {
     display: block;
     width: 100%;
- 
+
     padding: 12px 20px;
     margin: 0;
- 
+
     color: #ffffff;
     font-size: 17px;
     white-space: nowrap;
- 
+
     text-decoration: none;
 }
- 
+
 /* Efeito ao passar o mouse */
 .menu .item-submenu .submenu li a:hover {
     color: var(--cor-secundaria-2);
@@ -1255,13 +1257,13 @@ body {
 
 /* CAMINHO BANNER CARDÁPIO*/
 
-.parallax-padrao ul{
+.parallax-padrao ul {
     display: flex;
     justify-content: space-around;
     gap: 20px;
 }
 
-.parallax-padrao ul li{
+.parallax-padrao ul li {
     background-color: #b56a34;
     width: 150px;
     height: 65px;
@@ -1269,18 +1271,361 @@ body {
     border: solid rgba(0, 0, 0, 0.506);
     display: flex;
     justify-content: center;
-    align-items:center ;
+    align-items: center;
     transition: transform 0.3s ease;
 }
 
-.parallax-padrao ul li a{
+.parallax-padrao ul li a {
     font-size: 19px;
     font-family: var(--fonte-titulo);
     color: #fff;
     text-decoration: none;
 }
 
-.parallax-padrao ul li:hover{
+.parallax-padrao ul li:hover {
     transform: translateY(-10px) scale(1.10);
 }
 
+
+
+/* DOCUMENTAÇÃO */
+
+
+
+.md-4 .h3 {
+    font-family: var(--fonte-titulo);
+    font-size: 40px;
+    color: var(--cor-primaria);
+    margin: 30px;
+}
+
+.md-4 p {
+    font-family: var(--fonte-texto);
+    font-size: 28px;
+    color: var(--cor-texto);
+    margin: 10px 30px;
+}
+
+
+
+
+.alert {
+    background-color: transparent;
+    margin: 0 30px 50px;
+}
+
+/* COLUNAS */
+
+.titulo {
+    background-color: var(--cor-primaria);
+    width: 85%;
+    height: 100px;
+    margin: 0 auto;
+    border-radius: 10px 10px 0 0;
+}
+
+.titulo h1 {
+    font-size: 28px;
+    color: #fff;
+    font-family: var(--fonte-titulo);
+    margin: 20px;
+    padding-top: 10px;
+}
+
+.titulo p {
+    font-size: 18px;
+    color: #fff;
+    font-family: var(--fonte-texto);
+    margin: 20px;
+}
+
+.descricao {
+    background-color: var(--cor-fundo-1);
+    width: 85%;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    margin: 0 auto;
+    padding-top: 20px;
+    border: 5px solid var(--cor-primaria);
+    border-radius: 0 0 10px 10px;
+}
+
+
+.coluna li {
+    margin: 25px 0;
+}
+
+.metodo code {
+    background-color: var(--cor-primaria);
+    color: #fff;
+    border-radius: 10px;
+    padding: 5px 15px;
+}
+
+
+
+.sucess {
+    background-color: rgba(44, 145, 13, 0.686) !important;
+    color: #fff;
+    border-radius: 10px;
+    padding: 5px 15px;
+}
+
+
+.previsto {
+    background-color: rgba(77, 68, 51, 0.452) !important;
+    color: #fff;
+    border-radius: 10px;
+    padding: 5px 15px;
+}
+
+.coluna code {
+    font-family: var(--fonte-texto);
+    font-weight: 300;
+    font-size: 18px;
+}
+
+
+.coluna strong {
+    font-family: var(--fonte-titulo);
+    font-weight: 300;
+    font-size: 22px;
+}
+
+/* Modal de exemplos da documentação da API */
+.api-status-clicavel {
+    cursor: pointer;
+    transition: filter .2s ease, transform .2s ease, padding .3s ease;
+}
+
+.api-status-clicavel:hover,
+.api-status-clicavel:focus-visible {
+    filter: brightness(1.15);
+    transform: translateY(-1px);
+    padding: 10px 20px;
+    outline-offset: 3px;
+}
+
+.api-modal {
+    position: fixed;
+    inset: 0;
+    z-index: 1000;
+    display: none;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+    background: rgba(0, 0, 0, .7);
+}
+
+.api-modal.aberto {
+    display: flex;
+}
+
+.api-modal__painel {
+    position: relative;
+    width: min(720px, 100%);
+    max-height: 90vh;
+    overflow: auto;
+    padding: 28px;
+    border-radius: 12px;
+    background: var(--cor-fundo-1);
+    color: var(--cor-texto);
+}
+
+.api-modal__painel h2 {
+    margin: 0 40px 12px 0;
+    font-size: 32px;
+}
+
+.api-modal__painel p {
+    font-size: 18px;
+}
+
+.api-modal__painel pre {
+    max-height: 48vh;
+    overflow: auto;
+    padding: 18px;
+    border-radius: 8px;
+    background: #242424;
+    color: #f3e8dc;
+    font-size: 14px;
+}
+
+.api-modal__fechar {
+    position: absolute;
+    top: 12px;
+    right: 16px;
+    border: 0;
+    background: transparent;
+    color: var(--cor-primaria);
+    font-size: 36px;
+    line-height: 1;
+    cursor: pointer;
+}
+
+/* Acabamento do modal da documentação */
+.api-modal {
+    backdrop-filter: blur(5px);
+    background: rgba(23, 17, 13, .72);
+    animation: api-fundo .2s ease both;
+}
+
+.api-modal__painel {
+    width: min(760px, 100%);
+    padding: 34px;
+    border: 1px solid rgba(75, 46, 30, .12);
+    border-radius: 20px;
+    background: #fffaf5;
+    box-shadow: 0 28px 90px rgba(0, 0, 0, .38);
+    animation: api-painel .25s ease both;
+}
+
+.api-modal__painel h2 {
+    margin: 0 48px 8px 0;
+    color: var(--cor-primaria);
+    font-family: var(--fonte-titulo);
+    font-size: 34px;
+}
+
+.api-modal__painel #api-modal-resumo {
+    margin: 0 0 22px;
+    color: #74685f;
+    font-family: Arial, sans-serif;
+    font-size: 15px;
+}
+
+.api-modal__metadados {
+    display: grid;
+    grid-template-columns: 130px 1fr;
+    gap: 12px;
+    margin-bottom: 18px;
+}
+
+.api-modal__metadados>div {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    min-width: 0;
+    padding: 13px 15px;
+    border: 1px solid #eadbce;
+    border-radius: 12px;
+    background: #f7eee6;
+}
+
+.api-modal__metadados span {
+    color: #80634e;
+    font: 700 11px Arial, sans-serif;
+    letter-spacing: .1em;
+    text-transform: uppercase;
+}
+
+.api-modal__metadados code {
+    overflow-wrap: anywhere;
+    color: var(--cor-primaria);
+    font: 600 14px ui-monospace, SFMono-Regular, Menlo, monospace;
+}
+
+.api-modal__detalhes {
+    margin: 0 0 20px;
+    padding: 16px 18px;
+    border-left: 4px solid var(--cor-destaque);
+    border-radius: 0 10px 10px 0;
+    background: #eef0e8;
+}
+
+.api-modal__detalhes strong {
+    color: #485137;
+    font: 700 14px Arial, sans-serif;
+}
+
+.api-modal__painel .api-modal__detalhes p {
+    margin: 6px 0 0;
+    color: #4d5147;
+    font: 14px/1.6 Arial, sans-serif;
+}
+
+.api-modal__codigo-titulo {
+    margin: 0 0 9px;
+    color: var(--cor-primaria);
+    font: 700 14px Arial, sans-serif;
+}
+
+.api-modal__painel pre {
+    position: relative;
+    max-height: 42vh;
+    margin: 0;
+    padding: 20px;
+    border: 1px solid #3d3834;
+    border-radius: 12px;
+    background: #24211f;
+    color: #f7eee6;
+    box-shadow: inset 0 1px 0 rgba(255, 255, 255, .06);
+    font: 13px/1.65 ui-monospace, SFMono-Regular, Menlo, monospace;
+    tab-size: 2;
+}
+
+.api-modal__fechar {
+    top: 17px;
+    right: 18px;
+    display: grid;
+    width: 40px;
+    height: 40px;
+    place-items: center;
+    border-radius: 50%;
+    background: #f1e5da;
+    color: var(--cor-primaria);
+    font: 30px/1 Arial, sans-serif;
+    transition: background .2s ease, transform .2s ease;
+}
+
+.api-modal__fechar:hover {
+    background: #e7d2c0;
+    transform: rotate(90deg);
+}
+
+@keyframes api-fundo {
+    from {
+        opacity: 0;
+    }
+
+    to {
+        opacity: 1;
+    }
+}
+
+@keyframes api-painel {
+    from {
+        opacity: 0;
+        transform: translateY(12px) scale(.98);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0) scale(1);
+    }
+}
+
+@media (max-width: 600px) {
+    .api-modal {
+        padding: 12px;
+    }
+
+    .api-modal__painel {
+        padding: 26px 18px 18px;
+        border-radius: 16px;
+    }
+
+    .api-modal__painel h2 {
+        font-size: 27px;
+    }
+
+    .api-modal__metadados {
+        grid-template-columns: 1fr;
+        gap: 8px;
+    }
+
+    .api-modal__painel pre {
+        font-size: 12px;
+    }
+}

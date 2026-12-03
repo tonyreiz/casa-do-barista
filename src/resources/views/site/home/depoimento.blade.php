@@ -6,20 +6,20 @@
             </header>
 
             <div class="roleta">
-            @forelse ($listaDepo as $lista)
+                @forelse ($listaDepo as $lista)
 
-            @php
-            // garantir queas estrelas fique entre 0 à 5
-                $estrela = max(
-                    0,
-                    min(5, (int) $lista->nota_depoimento)
-                );
-            //cliente relacionado com depoimento
-                $cliente = $lista->depoimentoCliente
+                @php
+                // garantir queas estrelas fique entre 0 à 5
+                    $estrela = max(
+                        0,
+                        min(5, (int) $lista->nota_depoimento)
+                    );
+                //cliente relacionado com depoimento
+                    $cliente = $lista->depoimentoCliente
 
-                //? = se
-                //: = senão
-            @endphp            
+                    //? = se
+                    //: = senão
+                @endphp            
 
                             <div class="info">
                                 <div class="estrela">
